@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=ebook-reader
+Exec=ebook-reader
+Icon=com.epub.Bookviewer
+Terminal=false
+Type=Application
+Categories=Utility;
+Keywords=GTK;
+StartupNotify=true
+DBusActivatable=true

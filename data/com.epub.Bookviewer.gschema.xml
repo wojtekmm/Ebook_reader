@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist gettext-domain="ebook-reader">
+	<schema id="com.epub.Bookviewer" path="/com/epub/Bookviewer/">
+	</schema>
+</schemalist>

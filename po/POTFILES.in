@@ -1,0 +1,8 @@
+# List of source files containing translatable strings.
+# Please keep this file sorted alphabetically.
+data/com.epub.Bookviewer.desktop.in
+data/com.epub.Bookviewer.metainfo.xml.in
+data/com.epub.Bookviewer.gschema.xml
+src/main.c
+src/ebook-reader-window.c
+src/ebook-reader-window.ui
